@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E7C7C7"
+    tools:context=".SigninActivity">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Signin Activity"
+        android:background="@drawable/shape3"
+        android:padding="10dp"
+        android:textColor="#000000"
+        android:textAlignment="center"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:fontFamily="cursive"/>
+<!--    bellow is a card view-->
+<androidx.cardview.widget.CardView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardElevation="13dp"
+    app:cardCornerRadius="12dp"
+    android:padding="10dp"
+    android:layout_margin="10dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="15dp">
+<!--        bellow is a edit text for email-->
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint=" 📧  Enter your email address"
+            android:textColorHint="#000"
+            android:textColor="#000"
+            android:id="@+id/email"
+            android:textSize="20sp"
+            android:padding="10dp"
+            android:background="#7469"/>
+        <!--        bellow is a edit text for password-->
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint=" 🔑  Enter your password "
+            android:layout_marginTop="30dp"
+            android:textColorHint="#000"
+            android:textColor="#000"
+            android:id="@+id/password"
+            android:textSize="20sp"
+            android:padding="10dp"
+            android:background="#7469"/>
+<!--        Bellow is a signin botton-->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:text=" 👤  Sign in"
+            android:id="@+id/signinbtn"
+            android:textSize="25sp"
+            android:textColor="#fff"
+            android:backgroundTint="#237"
+            android:layout_marginLeft="50dp"
+            android:layout_marginRight="50dp"/>
+        <!--            link to navigate to sugnup-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Don't have an account? Signup"
+            android:textAlignment="center"
+            android:layout_marginTop="10dp"
+            android:textColor="#2196F4"
+            android:id="@+id/gotosignup"/>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
+<!--    fotter goes here -->
+<include layout="@layout/fotter"/>
+</LinearLayout>

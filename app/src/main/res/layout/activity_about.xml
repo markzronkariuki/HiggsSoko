@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#348FD4"
+    android:padding="20dp"
+    android:orientation="vertical"
+    tools:context=".AboutActivity">
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="About us"
+
+    android:textStyle="bold"
+    android:textAlignment="center"
+    android:textSize="30sp"
+    android:fontFamily="cursive"
+    android:textColor="#FFF"
+    android:background="@drawable/shape"
+    android:padding="10dp"
+    android:shadowColor="#345"/>
+<!--    cardview goes here -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        app:cardElevation="10dp"
+        app:cardCornerRadius="10dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:orientation="vertical">
+<!--            edit text goes here -->
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:hint="Type here to s[eak..."
+                android:gravity="top"
+                android:id="@+id/edittext"
+                android:background="@drawable/editshape"
+                android:textColor="@color/black"/>
+<!--            put two buttons here -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="20dp"
+                    android:weightSum="2">
+                    <Button
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="🎤 speak"
+                        android:id="@+id/speak"
+                        android:textSize="20dp"
+                        android:backgroundTint="#2196F3"/>
+                    <Button
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="🛑 stop"
+                        android:id="@+id/stop"
+                        android:textSize="20dp"
+                        android:layout_marginStart="10dp"
+                        android:backgroundTint="#2196F3"/>
+
+                </LinearLayout>
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+</LinearLayout>
